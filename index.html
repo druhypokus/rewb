@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Úvod | FotoSvět</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- Vlastni CSS -->
+    <link rel="stylesheet" href="css/styl.css">
+</head>
+<body>
+
+    <!-- Hlavni navigace (Navbar) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-camera2 text-warning me-2"></i>FotoSvět <span class="badge bg-warning text-dark ms-1">Blog</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#hlavniMenu" aria-controls="hlavniMenu" aria-expanded="false" aria-label="Přepnout navigaci">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="hlavniMenu">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link active fw-bold" aria-current="page" href="index.html">
+                        <i class="bi bi-house-door me-1"></i>Úvod
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link "  href="galerie.html">
+                        <i class="bi bi-images me-1"></i>Fotogalerie
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link "  href="technika.html">
+                        <i class="bi bi-camera me-1"></i>Moje technika
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link "  href="lokality.html">
+                        <i class="bi bi-geo-alt me-1"></i>Databáze lokalit
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link "  href="rezervace.html">
+                        <i class="bi bi-envelope-paper me-1"></i>Kurz & Kontakt
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link "  href="wireframe.html">
+                        <i class="bi bi-phone me-1"></i>Wireframe a popis
+                    </a>
+                </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Drobeckova navigace (Breadcrumb) -->
+    <div class="bg-light border-bottom py-2">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item active" aria-current="page"><i class="bi bi-house-door"></i> Úvod</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+
+    <!-- Carousel (rotujici obrazky s textem hned pod menu) -->
+    <div id="hlavniCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#hlavniCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Snímek 1"></button>
+            <button type="button" data-bs-target="#hlavniCarousel" data-bs-slide-to="1" aria-label="Snímek 2"></button>
+            <button type="button" data-bs-target="#hlavniCarousel" data-bs-slide-to="2" aria-label="Snímek 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="img/slide1.jpg" class="d-block w-100" alt="Krajinářská fotografie">
+                <div class="carousel-caption d-block">
+                    <h2>Fotografujeme českou krajinu</h2>
+                    <p>Tipy na nejlepší vyhlídky, ranní mlhy a práci se světlem v přírodě.</p>
+                    <a href="galerie.html" class="btn btn-warning"><i class="bi bi-images me-1"></i> Prohlédnout galerii</a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="img/slide2.jpg" class="d-block w-100" alt="Makro fotografie">
+                <div class="carousel-caption d-block">
+                    <h2>Makro svět kolem nás</h2>
+                    <p>Jak vyfotit kapku rosy nebo hmyz i se základním objektivem.</p>
+                    <a href="technika.html" class="btn btn-light"><i class="bi bi-camera me-1"></i> Moje výbava</a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="img/slide3.jpg" class="d-block w-100" alt="Noční obloha">
+                <div class="carousel-caption d-block">
+                    <h2>Noční obloha a dlouhá expozice</h2>
+                    <p>Zachyťte Mléčnou dráhu a světelné stopy aut krok za krokem.</p>
+                    <a href="rezervace.html" class="btn btn-info text-dark"><i class="bi bi-calendar-check me-1"></i> Přihlásit se na kurz</a>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#hlavniCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Předchozí</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#hlavniCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Další</span>
+        </button>
+    </div>
+
+    <!-- Hlavni obsah -->
+    <main class="container my-5">
+        <!-- Uvodni sekce a ukazka ruznych stylu tlacitek + Modal -->
+        <section class="row align-items-center mb-5">
+            <div class="col-lg-8">
+                <h1 class="display-5 fw-bold">Vítejte na mém webu o fotografování</h1>
+                <p class="lead text-muted">
+                    Jmenuji se Jan Novák a fotografování přírody, hor a architektury se věnuji ve svém volném čase už 5 let. 
+                    Na těchto stránkách najdete mé oblíbené snímky, přehled techniky, databázi 55 zajímavých fotolokalit v ČR i možnost přihlásit se na společný fotoworkshop.
+                </p>
+                <!-- Ruzne styly tlacitek a odkazu s ikonami -->
+                <div class="d-flex flex-wrap gap-2 mt-3">
+                    <a href="lokality.html" class="btn btn-primary">
+                        <i class="bi bi-table me-1"></i> Databáze 55 lokalit
+                    </a>
+                    <a href="rezervace.html" class="btn btn-success">
+                        <i class="bi bi-pencil-square me-1"></i> Přihláška na fotokurz
+                    </a>
+                    <button type="button" class="btn btn-outline-dark" data-bs-toggle="modal" data-bs-target="#infoModal">
+                        <i class="bi bi-info-circle me-1"></i> Více o mně (Modal)
+                    </button>
+                    <a href="wireframe.html" class="btn btn-link text-decoration-none">
+                        <i class="bi bi-phone me-1"></i> Zobrazit mobilní wireframe &rarr;
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-4 mt-4 mt-lg-0">
+                <div class="card border-warning shadow-sm">
+                    <div class="card-header bg-warning text-dark fw-bold">
+                        <i class="bi bi-lightbulb me-1"></i> Rychlý tip pro začátečníky
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Zlatá hodinka</h5>
+                        <p class="card-text">Nejlepší světlo pro focení krajiny je hodinu po východu slunce a hodinu před jeho západem. Stíny jsou měkké a barvy teplé.</p>
+                        <button type="button" class="btn btn-sm btn-warning" data-bs-toggle="modal" data-bs-target="#infoModal">
+                            Zjistit více detailů
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="my-5">
+
+        <!-- Navs & Tabs (alespon 3 zalozky s obsahem po kliknuti) -->
+        <section class="mb-5">
+            <h2 class="mb-3"><i class="bi bi-sliders me-2 text-primary"></i>Základy nastavení fotoaparátu</h2>
+            <p class="text-muted">Přepínejte mezi záložkami a podívejte se, jaké nastavení používám pro různé žánry:</p>
+
+            <ul class="nav nav-tabs" id="fotoZalozky" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="krajina-tab" data-bs-toggle="tab" data-bs-target="#krajina-obsah" type="button" role="tab" aria-controls="krajina-obsah" aria-selected="true">
+                        <i class="bi bi-tree me-1"></i> Krajina
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="portret-tab" data-bs-toggle="tab" data-bs-target="#portret-obsah" type="button" role="tab" aria-controls="portret-obsah" aria-selected="false">
+                        <i class="bi bi-person-bounding-box me-1"></i> Portrét
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="noc-tab" data-bs-toggle="tab" data-bs-target="#noc-obsah" type="button" role="tab" aria-controls="noc-obsah" aria-selected="false">
+                        <i class="bi bi-moon-stars me-1"></i> Noční obloha
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="makro-tab" data-bs-toggle="tab" data-bs-target="#makro-obsah" type="button" role="tab" aria-controls="makro-obsah" aria-selected="false">
+                        <i class="bi bi-bug me-1"></i> Makro
+                    </button>
+                </li>
+            </ul>
+
+            <div class="tab-content border border-top-0 bg-white p-4 rounded-bottom shadow-sm" id="fotoZalozkyObsah">
+                <div class="tab-pane fade show active" id="krajina-obsah" role="tabpanel" aria-labelledby="krajina-tab">
+                    <h4>Fotografování krajiny</h4>
+                    <p>U krajiny chceme mít ostré jak popředí, tak vzdálené hory. Proto volíme vyšší clonové číslo a stativ.</p>
+                    <ul>
+                        <li><strong>Clona:</strong> f/8 až f/11 (nejvyšší ostrost objektivu)</li>
+                        <li><strong>ISO:</strong> 100 (minimální digitální šum)</li>
+                        <li><strong>Ohnisko:</strong> Širokoúhlé 16–24 mm</li>
+                    </ul>
+                </div>
+                <div class="tab-pane fade" id="portret-obsah" role="tabpanel" aria-labelledby="portret-tab">
+                    <h4>Portrétní fotografie</h4>
+                    <p>Cílem portrétu je oddělit fotografovanou osobu od pozadí pomocí malé hloubky ostrosti (rozmazané pozadí – bokeh).</p>
+                    <ul>
+                        <li><strong>Clona:</strong> f/1.8 až f/2.8</li>
+                        <li><strong>Čas závěrky:</strong> Minimálně 1/200 s, aby nebyl pohyb rozmazaný</li>
+                        <li><strong>Ohnisko:</strong> 50 mm nebo 85 mm</li>
+                    </ul>
+                </div>
+                <div class="tab-pane fade" id="noc-obsah" role="tabpanel" aria-labelledby="noc-tab">
+                    <h4>Noční fotografie a hvězdy</h4>
+                    <p>V noci je málo světla, proto musíme použít pevný stativ, samospoušť a dlouhý expoziční čas.</p>
+                    <ul>
+                        <li><strong>Clona:</strong> Co nejnižší (např. f/2.8)</li>
+                        <li><strong>Čas závěrky:</strong> 15 až 25 sekund</li>
+                        <li><strong>ISO:</strong> 1600 až 3200</li>
+                    </ul>
+                </div>
+                <div class="tab-pane fade" id="makro-obsah" role="tabpanel" aria-labelledby="makro-tab">
+                    <h4>Makro fotografie detailů</h4>
+                    <p>Při focení zblízka je hloubka ostrosti jen několik milimetrů. Doporučuji ostřit manuálně.</p>
+                    <ul>
+                        <li><strong>Clona:</strong> f/8 až f/13</li>
+                        <li><strong>Čas závěrky:</strong> 1/250 s (kvůli větru a pohybu hmyzu)</li>
+                        <li><strong>Pomůcky:</strong> Makro objektiv nebo mezikroužky</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Karty s ukazkou sekci webu -->
+        <section>
+            <h2 class="mb-4"><i class="bi bi-compass me-2 text-primary"></i>Co na webu najdete</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="img/galerie1.jpg" class="card-img-top karta-obrazek" alt="Beskydy">
+                        <div class="card-body">
+                            <h5 class="card-title">Fotogalerie</h5>
+                            <p class="card-text">Výběr mých nejlepších snímků z Beskyd, Šumavy i Prahy včetně informací o použitém nastavení.</p>
+                        </div>
+                        <div class="card-footer bg-white border-0 pb-3">
+                            <a href="galerie.html" class="btn btn-outline-primary w-100">Otevřít galerii</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="img/galerie2.jpg" class="card-img-top karta-obrazek" alt="Šumava">
+                        <div class="card-body">
+                            <h5 class="card-title">Databáze 55 fotolokalit</h5>
+                            <p class="card-text">Přehledná tabulka s vyhledáváním, řazením a stránkováním. Najděte ideální místo na focení podle kraje.</p>
+                        </div>
+                        <div class="card-footer bg-white border-0 pb-3">
+                            <a href="lokality.html" class="btn btn-outline-success w-100">Prohledat tabulku</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="img/galerie3.jpg" class="card-img-top karta-obrazek" alt="Praha">
+                        <div class="card-body">
+                            <h5 class="card-title">Fotoworkshopy & Kontakt</h5>
+                            <p class="card-text">Chcete se naučit ovládat zrcadlovku nebo bezzrcadlovku v praxi? Vyplňte přihlašovací formulář.</p>
+                        </div>
+                        <div class="card-footer bg-white border-0 pb-3">
+                            <a href="rezervace.html" class="btn btn-outline-warning text-dark w-100">Vyplnit formulář</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modalni okno s podrobnymi informacemi -->
+    <div class="modal fade" id="infoModal" tabindex="-1" aria-labelledby="infoModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header bg-dark text-white">
+                    <h5 class="modal-title" id="infoModalLabel"><i class="bi bi-person-badge me-2 text-warning"></i>O projektu FotoSvět a autorovi</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Zavřít"></button>
+                </div>
+                <div class="modal-body">
+                    <h6>Kdo za projektem stojí?</h6>
+                    <p>Ahoj! Jmenuji se Jan Novák, studuji informatiku a ve volném čase vyrážím s batohem a fotoaparátem do přírody. Tento web vznikl jako semestrální práce na ukázku responzivního webdesignu v Bootstrapu 5.</p>
+                    <hr>
+                    <h6>Jak probíhají fotografické vycházky?</h6>
+                    <ul>
+                        <li><strong>Malé skupiny:</strong> Maximálně 6 účastníků, abych se mohl věnovat každému individuálně.</li>
+                        <li><strong>Vhodné pro začátečníky:</strong> Vysvětlím vše od základů (clona, čas, ISO, kompozice).</li>
+                        <li><strong>Lokality po celé ČR:</strong> Nejčastěji jezdíme do Beskyd, Českého Švýcarska a na Pálavu.</li>
+                    </ul>
+                    <div class="alert alert-info mb-0">
+                        <i class="bi bi-info-circle-fill me-1"></i> Nejbližší volný termín workshopu je v sobotu od 6:00 na Lysé hoře.
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Zavřít</button>
+                    <a href="rezervace.html" class="btn btn-primary">Přejít na přihlášku</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- Paticka stranky -->
+    <footer class="bg-dark text-light py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <h5><i class="bi bi-camera2 text-warning me-2"></i>FotoSvět – Můj fotografický web</h5>
+                    <p class="text-secondary mb-0">Semestrální projekt vytvořený pomocí frameworku Bootstrap 5.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="index.html" class="btn btn-outline-light btn-sm me-1"><i class="bi bi-house"></i> Úvod</a>
+                    <a href="lokality.html" class="btn btn-outline-warning btn-sm me-1"><i class="bi bi-table"></i> Tabulka</a>
+                    <a href="rezervace.html" class="btn btn-warning btn-sm"><i class="bi bi-pencil-square"></i> Formulář</a>
+                    <p class="text-secondary small mt-2 mb-0">&copy; 2026 FotoSvět | Všechna práva vyhrazena</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+</body>
+</html>

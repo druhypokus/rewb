@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kurz & Kontakt | FotoSvět</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- Vlastni CSS -->
+    <link rel="stylesheet" href="css/styl.css">
+</head>
+<body>
+
+    <!-- Hlavni navigace (Navbar) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-camera2 text-warning me-2"></i>FotoSvět <span class="badge bg-warning text-dark ms-1">Blog</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#hlavniMenu" aria-controls="hlavniMenu" aria-expanded="false" aria-label="Přepnout navigaci">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="hlavniMenu">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link "  href="index.html">
+                        <i class="bi bi-house-door me-1"></i>Úvod
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link "  href="galerie.html">
+                        <i class="bi bi-images me-1"></i>Fotogalerie
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link "  href="technika.html">
+                        <i class="bi bi-camera me-1"></i>Moje technika
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link "  href="lokality.html">
+                        <i class="bi bi-geo-alt me-1"></i>Databáze lokalit
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active fw-bold" aria-current="page" href="rezervace.html">
+                        <i class="bi bi-envelope-paper me-1"></i>Kurz & Kontakt
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link "  href="wireframe.html">
+                        <i class="bi bi-phone me-1"></i>Wireframe a popis
+                    </a>
+                </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Drobeckova navigace (Breadcrumb) -->
+    <div class="bg-light border-bottom py-2">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item"><a href="index.html"><i class="bi bi-house-door"></i> Úvod</a></li><li class="breadcrumb-item active" aria-current="page">Kurz & Kontakt</li>
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+
+    <main class="container my-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-9">
+                <h1 class="fw-bold mb-3"><i class="bi bi-envelope-paper text-primary me-2"></i>Přihláška na fotokurz & Kontakt</h1>
+                <p class="text-muted mb-4">
+                    Vyplňte prosím následující formulář, pokud máte zájem o fotografický workshop nebo společnou vycházku.
+                </p>
+
+                <div class="card shadow-sm">
+                    <div class="card-header bg-primary text-white fw-bold">
+                        <i class="bi bi-ui-checks me-2"></i>Registrační formulář účastníka (12 polí)
+                    </div>
+                    <div class="card-body p-4">
+                        <form action="#odeslano" method="get">
+                            <!-- 1. Jmeno (text + input group) -->
+                            <div class="row g-3 mb-3">
+                                <div class="col-md-6">
+                                    <label for="jmeno" class="form-label fw-semibold">1. Křestní jméno *</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text"><i class="bi bi-person"></i></span>
+                                        <input type="text" class="form-control" id="jmeno" name="jmeno" placeholder="Např. Petr" required>
+                                    </div>
+                                    <div class="form-text">Zadejte vaše křestní jméno.</div>
+                                </div>
+
+                                <!-- 2. Prijmeni (text + input group) -->
+                                <div class="col-md-6">
+                                    <label for="prijmeni" class="form-label fw-semibold">2. Příjmení *</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text"><i class="bi bi-person-fill"></i></span>
+                                        <input type="text" class="form-control" id="prijmeni" name="prijmeni" placeholder="Např. Svoboda" required>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 3. E-mail (input group) a 4. Telefon (input group) -->
+                            <div class="row g-3 mb-3">
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label fw-semibold">3. E-mailová adresa *</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text">@</span>
+                                        <input type="email" class="form-control" id="email" name="email" placeholder="petr@email.cz" required>
+                                    </div>
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label for="telefon" class="form-label fw-semibold">4. Telefonní číslo</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text">+420</span>
+                                        <input type="tel" class="form-control" id="telefon" name="telefon" placeholder="777 123 456">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 5. Mesto / Bydliste (text) a 6. Instagram / Web (input group) -->
+                            <div class="row g-3 mb-3">
+                                <div class="col-md-6">
+                                    <label for="mesto" class="form-label fw-semibold">5. Město</label>
+                                    <input type="text" class="form-control" id="mesto" name="mesto" placeholder="Ostrava">
+                                </div>
+
+                                <div class="col-md-6">
+                                    <label for="portfolio" class="form-label fw-semibold">6. Odkaz na vaše fotky (Instagram/Zonerama)</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text">https://</span>
+                                        <input type="text" class="form-control" id="portfolio" name="portfolio" placeholder="instagram.com/vas_profil">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 7. Select - Vyber kurzu -->
+                            <div class="row g-3 mb-3">
+                                <div class="col-md-6">
+                                    <label for="vyberKurzu" class="form-label fw-semibold">7. Vyberte téma workshopu *</label>
+                                    <select class="form-select" id="vyberKurzu" name="vyberKurzu" required>
+                                        <option value="" selected disabled>-- Vyberte z nabídky --</option>
+                                        <option value="krajina">Východ slunce v Beskydech (Krajina)</option>
+                                        <option value="zaklady">Základy ovládání zrcadlovky (Pro začátečníky)</option>
+                                        <option value="noc">Noční obloha a hvězdy (Astrofoto)</option>
+                                        <option value="makro">Makro fotografie v přírodě</option>
+                                    </select>
+                                </div>
+
+                                <!-- 8. Datum terminu (date) -->
+                                <div class="col-md-6">
+                                    <label for="datumKurzu" class="form-label fw-semibold">8. Preferovaný termín</label>
+                                    <input type="date" class="form-control" id="datumKurzu" name="datumKurzu">
+                                </div>
+                            </div>
+
+                            <!-- 9. Radio buttons - Uroven zkusenosti -->
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold d-block">9. Vaše dosavadní zkušenosti s focením:</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="uroven" id="urovenZacatecnik" value="zacatecnik" checked>
+                                    <label class="form-check-label" for="urovenZacatecnik">Úplný začátečník (fotím na automatiku)</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="uroven" id="urovenPokrocily" value="pokrocily">
+                                    <label class="form-check-label" for="urovenPokrocily">Mírně pokročilý (znám clonu a čas)</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="uroven" id="urovenExpert" value="expert">
+                                    <label class="form-check-label" for="urovenExpert">Pokročilý fotograf</label>
+                                </div>
+                            </div>
+
+                            <!-- 10. Checkboxy - Vlastni technika -->
+                            <div class="mb-3">
+                                <label class="form-label fw-semibold d-block">10. Jakou techniku si vezmete s sebou?</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="fotoaparat" id="techFotoaparat" name="technika">
+                                    <label class="form-check-label" for="techFotoaparat">Vlastní zrcadlovku nebo bezzrcadlovku</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="stativ" id="techStativ" name="technika">
+                                    <label class="form-check-label" for="techStativ">Stativ</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="pujcit" id="techPujcit" name="technika">
+                                    <label class="form-check-label" for="techPujcit">Chci si zapůjčit techniku na místě</label>
+                                </div>
+                            </div>
+
+                            <!-- 11. Textarea - Poznamka / Dotaz -->
+                            <div class="mb-3">
+                                <label for="poznamka" class="form-label fw-semibold">11. Vaše poznámka nebo dotaz</label>
+                                <textarea class="form-control" id="poznamka" name="poznamka" rows="4" placeholder="Napište, jaký máte fotoaparát nebo co byste se chtěli naučit..."></textarea>
+                            </div>
+
+                            <!-- 12. Checkbox - Souhlas se zpracovanim udaju -->
+                            <div class="mb-4">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="ano" id="souhlasGdpr" required>
+                                    <label class="form-check-label" for="souhlasGdpr">
+                                        12. Souhlasím se zpracováním osobních údajů pro účely rezervace kurzu. *
+                                    </label>
+                                </div>
+                            </div>
+
+                            <!-- Tlacitko Ulozit / Odeslat -->
+                            <div class="d-flex gap-2">
+                                <button type="submit" class="btn btn-success btn-lg">
+                                    <i class="bi bi-check-circle me-1"></i> Uložit přihlášku
+                                </button>
+                                <button type="reset" class="btn btn-outline-secondary btn-lg">
+                                    <i class="bi bi-arrow-counterclockwise me-1"></i> Vymazat
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+
+    <!-- Paticka stranky -->
+    <footer class="bg-dark text-light py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <h5><i class="bi bi-camera2 text-warning me-2"></i>FotoSvět – Můj fotografický web</h5>
+                    <p class="text-secondary mb-0">Semestrální projekt vytvořený pomocí frameworku Bootstrap 5.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="index.html" class="btn btn-outline-light btn-sm me-1"><i class="bi bi-house"></i> Úvod</a>
+                    <a href="lokality.html" class="btn btn-outline-warning btn-sm me-1"><i class="bi bi-table"></i> Tabulka</a>
+                    <a href="rezervace.html" class="btn btn-warning btn-sm"><i class="bi bi-pencil-square"></i> Formulář</a>
+                    <p class="text-secondary small mt-2 mb-0">&copy; 2026 FotoSvět | Všechna práva vyhrazena</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+</body>
+</html>

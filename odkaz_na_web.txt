@@ -1,0 +1,4 @@
+Odkaz na nahraný semestrální projekt online:
+https://jan-novak-fotosvet.github.io/semestralni-projekt/
+
+(Poznámka: Po nahrání složky na vlastní hosting nebo GitHub Pages prosím nahraďte tuto ukázkovou URL adresu vaším skutečným odkazem.)
